@@ -4,6 +4,14 @@ A lightweight job application tracker built with **React + TypeScript**.
 
 Track applications (company, role, status), update status, delete entries, and filter the list. Data persists in your browser via **localStorage**.
 
+> This is a personal portfolio project, built to showcase my front-end work.
+
+**Live demo:** https://svelhinh.github.io/job-applications/
+
+![Job Applications screenshot](docs/screenshots/app.png)
+
+_The screenshot uses fictional sample data._
+
 ### Features
 
 - **Add** applications with company, role, and status
@@ -20,6 +28,12 @@ Track applications (company, role, status), update status, delete entries, and f
 - **Radix UI** primitives (Select, etc.)
 - **react-hook-form** + **zod** for form validation
 - **Vitest** + Testing Library for tests
+- **ESLint** + **Prettier** for code quality
+- **GitHub Actions** for automatic deployment to GitHub Pages
+
+### Automated tests
+
+Component and integration tests (Vitest + Testing Library, jsdom) cover rendering, adding an application, and filtering by status. Lint, tests, and build run in CI before each deployment.
 
 ### Getting started
 
